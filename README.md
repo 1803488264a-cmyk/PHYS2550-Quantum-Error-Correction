@@ -8,6 +8,8 @@ Open [Results.ipynb](Results.ipynb) in Jupyter from the repository root to explo
 
 ## Project contributions
 
+### Ziqian Yang
+
 **Ziqian Yang was solely responsible for the computational and experimental components of this project**, including model development, experimental design, decoder training, benchmarking, data analysis, and the reproduction and extension of published research.
 
 - **Decoder development and benchmarking.** He developed and trained 3D CNN decoders for surface-code distances 3, 5 and 7 and compared them with MWPM on identical simulated shots.
@@ -16,7 +18,6 @@ Open [Results.ipynb](Results.ipynb) in Jupyter from the repository root to explo
 - **Willow data and paper reproduction.** He reanalyzed published Willow data, reproduced the decay fits for Fig. 3b, independently decoded selected hardware records with MWPM and reconstructed the plotted trajectories in Fig. 4c.
 - **Reproducibility.** He organized the scripts, trained weights, saved data, figures, validation checks and results notebook for the team to inspect and reproduce the analyses.
 
-Andrew identified the Nature paper that inspired the project. Aradhya worked on the results section of the report. Drake adapted figures for the two-column layout and worked on captions and figure placement.
 
 ### AI assistance
 
