@@ -18,10 +18,19 @@ Open [Results.ipynb](Results.ipynb) in Jupyter from the repository root to explo
 - **Willow data and paper reproduction.** He reanalyzed published Willow data, reproduced the decay fits for Fig. 3b, independently decoded selected hardware records with MWPM and reconstructed the plotted trajectories in Fig. 4c.
 - **Reproducibility.** He organized the scripts, trained weights, saved data, figures, validation checks and results notebook for the team to inspect and reproduce the analyses.
 
+### Aradhya Jain
+
+**Aradhya Jain authored the Results section of the report and reviewed the write-up as a whole.**
+
+- **Results synthesis.** He turned the full set of experiments into the paper's Results section: CNN vs. MWPM benchmarks at distances 3, 5 and 7, finite-distance threshold estimates, low-noise rare-event analysis, noise-mismatch tests, both reinforcement-learning control studies and the Willow hardware reanalysis. He tied each result back to the theory developed in the QEC and Machine Learning sections.
+- **Technical review.** He checked the codebase and saved outputs to confirm that the architecture, training settings, statistics and figures reported in the paper match what was actually run.
+- **Overall review.** He reviewed the full report for consistency between sections.
 
 ### AI assistance
 
 Ziqian Yang used ChatGPT to assist with experimental code generation and execution, output analysis, and figure preparation.
+
+Aradhya Jain used Claude Opus 5.5 (Extra effort) to assist with analyzing the saved results and drafting the Results section.
 
 ## Find an experiment
 
