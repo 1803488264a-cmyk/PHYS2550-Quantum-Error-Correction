@@ -1,0 +1,3001 @@
+policy,episode,n,errors
+No action,0,1280,10
+No action,1,1280,25
+No action,2,1280,6
+No action,3,1280,104
+No action,4,1280,13
+No action,5,1280,7
+No action,6,1280,13
+No action,7,1280,10
+No action,8,1280,5
+No action,9,1280,25
+No action,10,1280,12
+No action,11,1280,41
+No action,12,1280,1
+No action,13,1280,2
+No action,14,1280,11
+No action,15,1280,17
+No action,16,1280,2
+No action,17,1280,11
+No action,18,1280,22
+No action,19,1280,2
+No action,20,1280,9
+No action,21,1280,5
+No action,22,1280,4
+No action,23,1280,5
+No action,24,1280,19
+No action,25,1280,9
+No action,26,1280,54
+No action,27,1280,12
+No action,28,1280,47
+No action,29,1280,19
+No action,30,1280,13
+No action,31,1280,23
+No action,32,1280,39
+No action,33,1280,22
+No action,34,1280,0
+No action,35,1280,13
+No action,36,1280,120
+No action,37,1280,8
+No action,38,1280,16
+No action,39,1280,21
+No action,40,1280,8
+No action,41,1280,11
+No action,42,1280,9
+No action,43,1280,89
+No action,44,1280,3
+No action,45,1280,28
+No action,46,1280,60
+No action,47,1280,25
+No action,48,1280,8
+No action,49,1280,5
+No action,50,1280,40
+No action,51,1280,82
+No action,52,1280,3
+No action,53,1280,78
+No action,54,1280,14
+No action,55,1280,24
+No action,56,1280,8
+No action,57,1280,7
+No action,58,1280,130
+No action,59,1280,29
+No action,60,1280,6
+No action,61,1280,1
+No action,62,1280,3
+No action,63,1280,8
+No action,64,1280,22
+No action,65,1280,5
+No action,66,1280,6
+No action,67,1280,9
+No action,68,1280,32
+No action,69,1280,11
+No action,70,1280,19
+No action,71,1280,18
+No action,72,1280,3
+No action,73,1280,11
+No action,74,1280,7
+No action,75,1280,2
+No action,76,1280,16
+No action,77,1280,29
+No action,78,1280,13
+No action,79,1280,27
+No action,80,1280,19
+No action,81,1280,28
+No action,82,1280,7
+No action,83,1280,46
+No action,84,1280,13
+No action,85,1280,28
+No action,86,1280,12
+No action,87,1280,5
+No action,88,1280,3
+No action,89,1280,7
+No action,90,1280,2
+No action,91,1280,6
+No action,92,1280,81
+No action,93,1280,36
+No action,94,1280,2
+No action,95,1280,34
+No action,96,1280,1
+No action,97,1280,18
+No action,98,1280,32
+No action,99,1280,48
+No action,100,1280,4
+No action,101,1280,29
+No action,102,1280,7
+No action,103,1280,3
+No action,104,1280,31
+No action,105,1280,13
+No action,106,1280,11
+No action,107,1280,7
+No action,108,1280,11
+No action,109,1280,44
+No action,110,1280,3
+No action,111,1280,5
+No action,112,1280,98
+No action,113,1280,3
+No action,114,1280,9
+No action,115,1280,52
+No action,116,1280,8
+No action,117,1280,27
+No action,118,1280,28
+No action,119,1280,14
+No action,120,1280,7
+No action,121,1280,9
+No action,122,1280,40
+No action,123,1280,9
+No action,124,1280,3
+No action,125,1280,6
+No action,126,1280,28
+No action,127,1280,3
+No action,128,1280,0
+No action,129,1280,48
+No action,130,1280,6
+No action,131,1280,17
+No action,132,1280,2
+No action,133,1280,9
+No action,134,1280,9
+No action,135,1280,13
+No action,136,1280,3
+No action,137,1280,2
+No action,138,1280,96
+No action,139,1280,34
+No action,140,1280,7
+No action,141,1280,32
+No action,142,1280,14
+No action,143,1280,7
+No action,144,1280,24
+No action,145,1280,6
+No action,146,1280,5
+No action,147,1280,3
+No action,148,1280,17
+No action,149,1280,61
+No action,150,1280,5
+No action,151,1280,7
+No action,152,1280,4
+No action,153,1280,12
+No action,154,1280,4
+No action,155,1280,7
+No action,156,1280,38
+No action,157,1280,2
+No action,158,1280,10
+No action,159,1280,16
+No action,160,1280,3
+No action,161,1280,16
+No action,162,1280,3
+No action,163,1280,7
+No action,164,1280,90
+No action,165,1280,7
+No action,166,1280,40
+No action,167,1280,21
+No action,168,1280,4
+No action,169,1280,3
+No action,170,1280,13
+No action,171,1280,3
+No action,172,1280,3
+No action,173,1280,4
+No action,174,1280,23
+No action,175,1280,4
+No action,176,1280,12
+No action,177,1280,5
+No action,178,1280,1
+No action,179,1280,9
+No action,180,1280,33
+No action,181,1280,91
+No action,182,1280,14
+No action,183,1280,24
+No action,184,1280,33
+No action,185,1280,4
+No action,186,1280,12
+No action,187,1280,37
+No action,188,1280,1
+No action,189,1280,46
+No action,190,1280,2
+No action,191,1280,6
+No action,192,1280,25
+No action,193,1280,15
+No action,194,1280,19
+No action,195,1280,4
+No action,196,1280,4
+No action,197,1280,15
+No action,198,1280,24
+No action,199,1280,5
+No action,200,1280,47
+No action,201,1280,22
+No action,202,1280,27
+No action,203,1280,18
+No action,204,1280,5
+No action,205,1280,2
+No action,206,1280,5
+No action,207,1280,88
+No action,208,1280,9
+No action,209,1280,4
+No action,210,1280,7
+No action,211,1280,17
+No action,212,1280,31
+No action,213,1280,5
+No action,214,1280,19
+No action,215,1280,12
+No action,216,1280,17
+No action,217,1280,5
+No action,218,1280,2
+No action,219,1280,34
+No action,220,1280,5
+No action,221,1280,19
+No action,222,1280,49
+No action,223,1280,21
+No action,224,1280,103
+No action,225,1280,7
+No action,226,1280,5
+No action,227,1280,12
+No action,228,1280,19
+No action,229,1280,21
+No action,230,1280,9
+No action,231,1280,9
+No action,232,1280,17
+No action,233,1280,11
+No action,234,1280,11
+No action,235,1280,17
+No action,236,1280,49
+No action,237,1280,5
+No action,238,1280,1
+No action,239,1280,8
+No action,240,1280,10
+No action,241,1280,5
+No action,242,1280,6
+No action,243,1280,13
+No action,244,1280,16
+No action,245,1280,21
+No action,246,1280,15
+No action,247,1280,41
+No action,248,1280,35
+No action,249,1280,14
+No action,250,1280,8
+No action,251,1280,65
+No action,252,1280,18
+No action,253,1280,12
+No action,254,1280,11
+No action,255,1280,41
+No action,256,1280,7
+No action,257,1280,18
+No action,258,1280,86
+No action,259,1280,49
+No action,260,1280,6
+No action,261,1280,9
+No action,262,1280,7
+No action,263,1280,11
+No action,264,1280,2
+No action,265,1280,10
+No action,266,1280,15
+No action,267,1280,18
+No action,268,1280,5
+No action,269,1280,11
+No action,270,1280,9
+No action,271,1280,23
+No action,272,1280,5
+No action,273,1280,3
+No action,274,1280,1
+No action,275,1280,20
+No action,276,1280,5
+No action,277,1280,32
+No action,278,1280,41
+No action,279,1280,65
+No action,280,1280,19
+No action,281,1280,12
+No action,282,1280,8
+No action,283,1280,43
+No action,284,1280,6
+No action,285,1280,44
+No action,286,1280,4
+No action,287,1280,15
+No action,288,1280,3
+No action,289,1280,31
+No action,290,1280,5
+No action,291,1280,6
+No action,292,1280,1
+No action,293,1280,5
+No action,294,1280,5
+No action,295,1280,12
+No action,296,1280,96
+No action,297,1280,12
+No action,298,1280,2
+No action,299,1280,17
+No action,300,1280,14
+No action,301,1280,30
+No action,302,1280,14
+No action,303,1280,20
+No action,304,1280,6
+No action,305,1280,6
+No action,306,1280,54
+No action,307,1280,7
+No action,308,1280,9
+No action,309,1280,9
+No action,310,1280,26
+No action,311,1280,45
+No action,312,1280,8
+No action,313,1280,60
+No action,314,1280,18
+No action,315,1280,55
+No action,316,1280,7
+No action,317,1280,4
+No action,318,1280,23
+No action,319,1280,5
+No action,320,1280,50
+No action,321,1280,26
+No action,322,1280,31
+No action,323,1280,6
+No action,324,1280,7
+No action,325,1280,49
+No action,326,1280,12
+No action,327,1280,27
+No action,328,1280,6
+No action,329,1280,17
+No action,330,1280,4
+No action,331,1280,44
+No action,332,1280,4
+No action,333,1280,3
+No action,334,1280,13
+No action,335,1280,5
+No action,336,1280,11
+No action,337,1280,97
+No action,338,1280,3
+No action,339,1280,7
+No action,340,1280,6
+No action,341,1280,4
+No action,342,1280,4
+No action,343,1280,7
+No action,344,1280,11
+No action,345,1280,71
+No action,346,1280,6
+No action,347,1280,42
+No action,348,1280,157
+No action,349,1280,45
+No action,350,1280,12
+No action,351,1280,11
+No action,352,1280,27
+No action,353,1280,3
+No action,354,1280,17
+No action,355,1280,28
+No action,356,1280,27
+No action,357,1280,7
+No action,358,1280,13
+No action,359,1280,67
+No action,360,1280,6
+No action,361,1280,18
+No action,362,1280,1
+No action,363,1280,74
+No action,364,1280,12
+No action,365,1280,39
+No action,366,1280,13
+No action,367,1280,5
+No action,368,1280,4
+No action,369,1280,7
+No action,370,1280,6
+No action,371,1280,49
+No action,372,1280,59
+No action,373,1280,7
+No action,374,1280,6
+No action,375,1280,7
+No action,376,1280,40
+No action,377,1280,43
+No action,378,1280,35
+No action,379,1280,10
+No action,380,1280,14
+No action,381,1280,24
+No action,382,1280,11
+No action,383,1280,31
+No action,384,1280,52
+No action,385,1280,18
+No action,386,1280,43
+No action,387,1280,6
+No action,388,1280,11
+No action,389,1280,12
+No action,390,1280,6
+No action,391,1280,4
+No action,392,1280,12
+No action,393,1280,4
+No action,394,1280,42
+No action,395,1280,43
+No action,396,1280,35
+No action,397,1280,1
+No action,398,1280,8
+No action,399,1280,9
+No action,400,1280,20
+No action,401,1280,14
+No action,402,1280,59
+No action,403,1280,8
+No action,404,1280,6
+No action,405,1280,6
+No action,406,1280,9
+No action,407,1280,6
+No action,408,1280,1
+No action,409,1280,0
+No action,410,1280,1
+No action,411,1280,5
+No action,412,1280,1
+No action,413,1280,4
+No action,414,1280,20
+No action,415,1280,17
+No action,416,1280,25
+No action,417,1280,2
+No action,418,1280,17
+No action,419,1280,8
+No action,420,1280,67
+No action,421,1280,10
+No action,422,1280,8
+No action,423,1280,8
+No action,424,1280,16
+No action,425,1280,11
+No action,426,1280,16
+No action,427,1280,13
+No action,428,1280,8
+No action,429,1280,42
+No action,430,1280,11
+No action,431,1280,10
+No action,432,1280,54
+No action,433,1280,53
+No action,434,1280,12
+No action,435,1280,60
+No action,436,1280,17
+No action,437,1280,3
+No action,438,1280,37
+No action,439,1280,3
+No action,440,1280,2
+No action,441,1280,8
+No action,442,1280,10
+No action,443,1280,36
+No action,444,1280,8
+No action,445,1280,30
+No action,446,1280,10
+No action,447,1280,13
+No action,448,1280,74
+No action,449,1280,20
+No action,450,1280,25
+No action,451,1280,42
+No action,452,1280,16
+No action,453,1280,3
+No action,454,1280,27
+No action,455,1280,14
+No action,456,1280,74
+No action,457,1280,18
+No action,458,1280,11
+No action,459,1280,42
+No action,460,1280,5
+No action,461,1280,10
+No action,462,1280,26
+No action,463,1280,17
+No action,464,1280,5
+No action,465,1280,10
+No action,466,1280,5
+No action,467,1280,21
+No action,468,1280,4
+No action,469,1280,5
+No action,470,1280,4
+No action,471,1280,6
+No action,472,1280,11
+No action,473,1280,22
+No action,474,1280,84
+No action,475,1280,1
+No action,476,1280,12
+No action,477,1280,102
+No action,478,1280,11
+No action,479,1280,8
+No action,480,1280,26
+No action,481,1280,69
+No action,482,1280,4
+No action,483,1280,27
+No action,484,1280,5
+No action,485,1280,28
+No action,486,1280,90
+No action,487,1280,5
+No action,488,1280,47
+No action,489,1280,21
+No action,490,1280,3
+No action,491,1280,6
+No action,492,1280,129
+No action,493,1280,48
+No action,494,1280,99
+No action,495,1280,2
+No action,496,1280,13
+No action,497,1280,3
+No action,498,1280,18
+No action,499,1280,54
+No action,500,1280,4
+No action,501,1280,4
+No action,502,1280,15
+No action,503,1280,12
+No action,504,1280,36
+No action,505,1280,5
+No action,506,1280,7
+No action,507,1280,4
+No action,508,1280,6
+No action,509,1280,15
+No action,510,1280,9
+No action,511,1280,8
+No action,512,1280,51
+No action,513,1280,6
+No action,514,1280,8
+No action,515,1280,7
+No action,516,1280,46
+No action,517,1280,5
+No action,518,1280,8
+No action,519,1280,45
+No action,520,1280,1
+No action,521,1280,5
+No action,522,1280,6
+No action,523,1280,4
+No action,524,1280,7
+No action,525,1280,10
+No action,526,1280,26
+No action,527,1280,105
+No action,528,1280,6
+No action,529,1280,4
+No action,530,1280,56
+No action,531,1280,2
+No action,532,1280,19
+No action,533,1280,12
+No action,534,1280,14
+No action,535,1280,5
+No action,536,1280,21
+No action,537,1280,12
+No action,538,1280,8
+No action,539,1280,12
+No action,540,1280,4
+No action,541,1280,3
+No action,542,1280,6
+No action,543,1280,7
+No action,544,1280,3
+No action,545,1280,33
+No action,546,1280,8
+No action,547,1280,1
+No action,548,1280,12
+No action,549,1280,22
+No action,550,1280,3
+No action,551,1280,40
+No action,552,1280,59
+No action,553,1280,23
+No action,554,1280,9
+No action,555,1280,5
+No action,556,1280,25
+No action,557,1280,52
+No action,558,1280,3
+No action,559,1280,19
+No action,560,1280,25
+No action,561,1280,12
+No action,562,1280,8
+No action,563,1280,125
+No action,564,1280,53
+No action,565,1280,77
+No action,566,1280,27
+No action,567,1280,22
+No action,568,1280,12
+No action,569,1280,9
+No action,570,1280,30
+No action,571,1280,31
+No action,572,1280,21
+No action,573,1280,22
+No action,574,1280,6
+No action,575,1280,4
+No action,576,1280,5
+No action,577,1280,7
+No action,578,1280,4
+No action,579,1280,19
+No action,580,1280,16
+No action,581,1280,55
+No action,582,1280,15
+No action,583,1280,5
+No action,584,1280,21
+No action,585,1280,6
+No action,586,1280,19
+No action,587,1280,10
+No action,588,1280,14
+No action,589,1280,6
+No action,590,1280,14
+No action,591,1280,30
+No action,592,1280,9
+No action,593,1280,6
+No action,594,1280,6
+No action,595,1280,134
+No action,596,1280,3
+No action,597,1280,6
+No action,598,1280,20
+No action,599,1280,15
+No action,600,1280,13
+No action,601,1280,14
+No action,602,1280,14
+No action,603,1280,125
+No action,604,1280,4
+No action,605,1280,2
+No action,606,1280,18
+No action,607,1280,2
+No action,608,1280,14
+No action,609,1280,16
+No action,610,1280,15
+No action,611,1280,0
+No action,612,1280,9
+No action,613,1280,12
+No action,614,1280,15
+No action,615,1280,66
+No action,616,1280,0
+No action,617,1280,44
+No action,618,1280,25
+No action,619,1280,19
+No action,620,1280,11
+No action,621,1280,2
+No action,622,1280,127
+No action,623,1280,10
+No action,624,1280,11
+No action,625,1280,8
+No action,626,1280,60
+No action,627,1280,101
+No action,628,1280,13
+No action,629,1280,12
+No action,630,1280,25
+No action,631,1280,13
+No action,632,1280,7
+No action,633,1280,12
+No action,634,1280,78
+No action,635,1280,7
+No action,636,1280,3
+No action,637,1280,8
+No action,638,1280,23
+No action,639,1280,5
+No action,640,1280,12
+No action,641,1280,3
+No action,642,1280,14
+No action,643,1280,7
+No action,644,1280,22
+No action,645,1280,46
+No action,646,1280,5
+No action,647,1280,17
+No action,648,1280,9
+No action,649,1280,41
+No action,650,1280,2
+No action,651,1280,59
+No action,652,1280,4
+No action,653,1280,80
+No action,654,1280,8
+No action,655,1280,8
+No action,656,1280,13
+No action,657,1280,4
+No action,658,1280,4
+No action,659,1280,128
+No action,660,1280,11
+No action,661,1280,44
+No action,662,1280,17
+No action,663,1280,16
+No action,664,1280,21
+No action,665,1280,102
+No action,666,1280,6
+No action,667,1280,13
+No action,668,1280,25
+No action,669,1280,6
+No action,670,1280,13
+No action,671,1280,38
+No action,672,1280,30
+No action,673,1280,52
+No action,674,1280,11
+No action,675,1280,18
+No action,676,1280,27
+No action,677,1280,11
+No action,678,1280,9
+No action,679,1280,41
+No action,680,1280,13
+No action,681,1280,30
+No action,682,1280,3
+No action,683,1280,43
+No action,684,1280,18
+No action,685,1280,18
+No action,686,1280,35
+No action,687,1280,43
+No action,688,1280,32
+No action,689,1280,13
+No action,690,1280,74
+No action,691,1280,1
+No action,692,1280,17
+No action,693,1280,8
+No action,694,1280,23
+No action,695,1280,13
+No action,696,1280,33
+No action,697,1280,1
+No action,698,1280,8
+No action,699,1280,3
+No action,700,1280,12
+No action,701,1280,22
+No action,702,1280,10
+No action,703,1280,6
+No action,704,1280,4
+No action,705,1280,11
+No action,706,1280,5
+No action,707,1280,2
+No action,708,1280,56
+No action,709,1280,16
+No action,710,1280,10
+No action,711,1280,11
+No action,712,1280,2
+No action,713,1280,30
+No action,714,1280,10
+No action,715,1280,20
+No action,716,1280,20
+No action,717,1280,15
+No action,718,1280,2
+No action,719,1280,3
+No action,720,1280,28
+No action,721,1280,2
+No action,722,1280,10
+No action,723,1280,7
+No action,724,1280,13
+No action,725,1280,64
+No action,726,1280,13
+No action,727,1280,5
+No action,728,1280,9
+No action,729,1280,48
+No action,730,1280,5
+No action,731,1280,23
+No action,732,1280,9
+No action,733,1280,7
+No action,734,1280,25
+No action,735,1280,1
+No action,736,1280,5
+No action,737,1280,11
+No action,738,1280,11
+No action,739,1280,5
+No action,740,1280,5
+No action,741,1280,11
+No action,742,1280,3
+No action,743,1280,18
+No action,744,1280,4
+No action,745,1280,17
+No action,746,1280,34
+No action,747,1280,56
+No action,748,1280,19
+No action,749,1280,10
+No action,750,1280,11
+No action,751,1280,25
+No action,752,1280,10
+No action,753,1280,4
+No action,754,1280,5
+No action,755,1280,29
+No action,756,1280,53
+No action,757,1280,34
+No action,758,1280,50
+No action,759,1280,14
+No action,760,1280,40
+No action,761,1280,15
+No action,762,1280,7
+No action,763,1280,3
+No action,764,1280,8
+No action,765,1280,14
+No action,766,1280,4
+No action,767,1280,1
+No action,768,1280,12
+No action,769,1280,6
+No action,770,1280,36
+No action,771,1280,4
+No action,772,1280,9
+No action,773,1280,1
+No action,774,1280,6
+No action,775,1280,55
+No action,776,1280,6
+No action,777,1280,14
+No action,778,1280,4
+No action,779,1280,11
+No action,780,1280,7
+No action,781,1280,10
+No action,782,1280,13
+No action,783,1280,33
+No action,784,1280,16
+No action,785,1280,43
+No action,786,1280,2
+No action,787,1280,1
+No action,788,1280,6
+No action,789,1280,51
+No action,790,1280,29
+No action,791,1280,7
+No action,792,1280,4
+No action,793,1280,88
+No action,794,1280,7
+No action,795,1280,1
+No action,796,1280,6
+No action,797,1280,7
+No action,798,1280,42
+No action,799,1280,8
+No action,800,1280,29
+No action,801,1280,127
+No action,802,1280,62
+No action,803,1280,16
+No action,804,1280,10
+No action,805,1280,6
+No action,806,1280,60
+No action,807,1280,68
+No action,808,1280,49
+No action,809,1280,10
+No action,810,1280,8
+No action,811,1280,5
+No action,812,1280,13
+No action,813,1280,6
+No action,814,1280,4
+No action,815,1280,8
+No action,816,1280,4
+No action,817,1280,11
+No action,818,1280,2
+No action,819,1280,16
+No action,820,1280,11
+No action,821,1280,14
+No action,822,1280,12
+No action,823,1280,87
+No action,824,1280,31
+No action,825,1280,19
+No action,826,1280,8
+No action,827,1280,1
+No action,828,1280,12
+No action,829,1280,0
+No action,830,1280,9
+No action,831,1280,35
+No action,832,1280,11
+No action,833,1280,7
+No action,834,1280,4
+No action,835,1280,4
+No action,836,1280,123
+No action,837,1280,7
+No action,838,1280,5
+No action,839,1280,5
+No action,840,1280,43
+No action,841,1280,5
+No action,842,1280,5
+No action,843,1280,4
+No action,844,1280,17
+No action,845,1280,3
+No action,846,1280,10
+No action,847,1280,63
+No action,848,1280,80
+No action,849,1280,15
+No action,850,1280,68
+No action,851,1280,5
+No action,852,1280,10
+No action,853,1280,45
+No action,854,1280,21
+No action,855,1280,11
+No action,856,1280,62
+No action,857,1280,8
+No action,858,1280,5
+No action,859,1280,9
+No action,860,1280,8
+No action,861,1280,20
+No action,862,1280,17
+No action,863,1280,3
+No action,864,1280,8
+No action,865,1280,16
+No action,866,1280,5
+No action,867,1280,5
+No action,868,1280,19
+No action,869,1280,10
+No action,870,1280,24
+No action,871,1280,7
+No action,872,1280,6
+No action,873,1280,4
+No action,874,1280,5
+No action,875,1280,6
+No action,876,1280,10
+No action,877,1280,11
+No action,878,1280,13
+No action,879,1280,5
+No action,880,1280,4
+No action,881,1280,11
+No action,882,1280,110
+No action,883,1280,29
+No action,884,1280,2
+No action,885,1280,6
+No action,886,1280,11
+No action,887,1280,19
+No action,888,1280,39
+No action,889,1280,13
+No action,890,1280,25
+No action,891,1280,8
+No action,892,1280,33
+No action,893,1280,28
+No action,894,1280,48
+No action,895,1280,12
+No action,896,1280,11
+No action,897,1280,12
+No action,898,1280,6
+No action,899,1280,4
+No action,900,1280,8
+No action,901,1280,77
+No action,902,1280,1
+No action,903,1280,9
+No action,904,1280,4
+No action,905,1280,24
+No action,906,1280,19
+No action,907,1280,36
+No action,908,1280,11
+No action,909,1280,14
+No action,910,1280,108
+No action,911,1280,28
+No action,912,1280,59
+No action,913,1280,55
+No action,914,1280,50
+No action,915,1280,11
+No action,916,1280,30
+No action,917,1280,2
+No action,918,1280,4
+No action,919,1280,6
+No action,920,1280,5
+No action,921,1280,3
+No action,922,1280,6
+No action,923,1280,4
+No action,924,1280,38
+No action,925,1280,32
+No action,926,1280,8
+No action,927,1280,32
+No action,928,1280,5
+No action,929,1280,3
+No action,930,1280,12
+No action,931,1280,43
+No action,932,1280,7
+No action,933,1280,4
+No action,934,1280,3
+No action,935,1280,62
+No action,936,1280,3
+No action,937,1280,7
+No action,938,1280,3
+No action,939,1280,2
+No action,940,1280,5
+No action,941,1280,17
+No action,942,1280,11
+No action,943,1280,29
+No action,944,1280,18
+No action,945,1280,12
+No action,946,1280,9
+No action,947,1280,49
+No action,948,1280,24
+No action,949,1280,32
+No action,950,1280,58
+No action,951,1280,9
+No action,952,1280,4
+No action,953,1280,20
+No action,954,1280,60
+No action,955,1280,9
+No action,956,1280,6
+No action,957,1280,61
+No action,958,1280,50
+No action,959,1280,55
+No action,960,1280,19
+No action,961,1280,22
+No action,962,1280,12
+No action,963,1280,5
+No action,964,1280,11
+No action,965,1280,12
+No action,966,1280,31
+No action,967,1280,33
+No action,968,1280,26
+No action,969,1280,9
+No action,970,1280,5
+No action,971,1280,4
+No action,972,1280,10
+No action,973,1280,4
+No action,974,1280,23
+No action,975,1280,7
+No action,976,1280,9
+No action,977,1280,7
+No action,978,1280,7
+No action,979,1280,8
+No action,980,1280,8
+No action,981,1280,5
+No action,982,1280,3
+No action,983,1280,15
+No action,984,1280,8
+No action,985,1280,97
+No action,986,1280,4
+No action,987,1280,3
+No action,988,1280,21
+No action,989,1280,38
+No action,990,1280,3
+No action,991,1280,8
+No action,992,1280,38
+No action,993,1280,129
+No action,994,1280,18
+No action,995,1280,5
+No action,996,1280,62
+No action,997,1280,65
+No action,998,1280,1
+No action,999,1280,6
+Deadband,0,1280,3
+Deadband,1,1280,1
+Deadband,2,1280,1
+Deadband,3,1280,1
+Deadband,4,1280,2
+Deadband,5,1280,2
+Deadband,6,1280,2
+Deadband,7,1280,0
+Deadband,8,1280,2
+Deadband,9,1280,1
+Deadband,10,1280,3
+Deadband,11,1280,0
+Deadband,12,1280,2
+Deadband,13,1280,1
+Deadband,14,1280,2
+Deadband,15,1280,5
+Deadband,16,1280,0
+Deadband,17,1280,0
+Deadband,18,1280,3
+Deadband,19,1280,2
+Deadband,20,1280,5
+Deadband,21,1280,2
+Deadband,22,1280,2
+Deadband,23,1280,4
+Deadband,24,1280,0
+Deadband,25,1280,3
+Deadband,26,1280,1
+Deadband,27,1280,1
+Deadband,28,1280,2
+Deadband,29,1280,1
+Deadband,30,1280,0
+Deadband,31,1280,0
+Deadband,32,1280,1
+Deadband,33,1280,2
+Deadband,34,1280,2
+Deadband,35,1280,2
+Deadband,36,1280,1
+Deadband,37,1280,1
+Deadband,38,1280,3
+Deadband,39,1280,1
+Deadband,40,1280,0
+Deadband,41,1280,0
+Deadband,42,1280,3
+Deadband,43,1280,2
+Deadband,44,1280,2
+Deadband,45,1280,3
+Deadband,46,1280,3
+Deadband,47,1280,1
+Deadband,48,1280,1
+Deadband,49,1280,1
+Deadband,50,1280,4
+Deadband,51,1280,0
+Deadband,52,1280,0
+Deadband,53,1280,2
+Deadband,54,1280,3
+Deadband,55,1280,3
+Deadband,56,1280,0
+Deadband,57,1280,3
+Deadband,58,1280,5
+Deadband,59,1280,2
+Deadband,60,1280,4
+Deadband,61,1280,1
+Deadband,62,1280,1
+Deadband,63,1280,2
+Deadband,64,1280,0
+Deadband,65,1280,0
+Deadband,66,1280,1
+Deadband,67,1280,3
+Deadband,68,1280,2
+Deadband,69,1280,2
+Deadband,70,1280,3
+Deadband,71,1280,4
+Deadband,72,1280,2
+Deadband,73,1280,1
+Deadband,74,1280,1
+Deadband,75,1280,4
+Deadband,76,1280,1
+Deadband,77,1280,1
+Deadband,78,1280,1
+Deadband,79,1280,0
+Deadband,80,1280,3
+Deadband,81,1280,5
+Deadband,82,1280,1
+Deadband,83,1280,3
+Deadband,84,1280,3
+Deadband,85,1280,1
+Deadband,86,1280,2
+Deadband,87,1280,1
+Deadband,88,1280,1
+Deadband,89,1280,0
+Deadband,90,1280,2
+Deadband,91,1280,1
+Deadband,92,1280,1
+Deadband,93,1280,1
+Deadband,94,1280,0
+Deadband,95,1280,1
+Deadband,96,1280,1
+Deadband,97,1280,1
+Deadband,98,1280,2
+Deadband,99,1280,3
+Deadband,100,1280,1
+Deadband,101,1280,2
+Deadband,102,1280,2
+Deadband,103,1280,0
+Deadband,104,1280,1
+Deadband,105,1280,0
+Deadband,106,1280,0
+Deadband,107,1280,0
+Deadband,108,1280,2
+Deadband,109,1280,2
+Deadband,110,1280,2
+Deadband,111,1280,3
+Deadband,112,1280,0
+Deadband,113,1280,0
+Deadband,114,1280,1
+Deadband,115,1280,1
+Deadband,116,1280,2
+Deadband,117,1280,2
+Deadband,118,1280,0
+Deadband,119,1280,1
+Deadband,120,1280,2
+Deadband,121,1280,1
+Deadband,122,1280,2
+Deadband,123,1280,3
+Deadband,124,1280,1
+Deadband,125,1280,2
+Deadband,126,1280,1
+Deadband,127,1280,1
+Deadband,128,1280,1
+Deadband,129,1280,1
+Deadband,130,1280,1
+Deadband,131,1280,1
+Deadband,132,1280,1
+Deadband,133,1280,1
+Deadband,134,1280,3
+Deadband,135,1280,1
+Deadband,136,1280,2
+Deadband,137,1280,0
+Deadband,138,1280,2
+Deadband,139,1280,4
+Deadband,140,1280,0
+Deadband,141,1280,2
+Deadband,142,1280,1
+Deadband,143,1280,3
+Deadband,144,1280,3
+Deadband,145,1280,2
+Deadband,146,1280,4
+Deadband,147,1280,0
+Deadband,148,1280,0
+Deadband,149,1280,2
+Deadband,150,1280,0
+Deadband,151,1280,1
+Deadband,152,1280,0
+Deadband,153,1280,2
+Deadband,154,1280,0
+Deadband,155,1280,0
+Deadband,156,1280,2
+Deadband,157,1280,1
+Deadband,158,1280,1
+Deadband,159,1280,0
+Deadband,160,1280,4
+Deadband,161,1280,3
+Deadband,162,1280,0
+Deadband,163,1280,1
+Deadband,164,1280,4
+Deadband,165,1280,1
+Deadband,166,1280,2
+Deadband,167,1280,2
+Deadband,168,1280,1
+Deadband,169,1280,3
+Deadband,170,1280,4
+Deadband,171,1280,2
+Deadband,172,1280,2
+Deadband,173,1280,3
+Deadband,174,1280,3
+Deadband,175,1280,0
+Deadband,176,1280,2
+Deadband,177,1280,1
+Deadband,178,1280,2
+Deadband,179,1280,1
+Deadband,180,1280,2
+Deadband,181,1280,2
+Deadband,182,1280,0
+Deadband,183,1280,0
+Deadband,184,1280,0
+Deadband,185,1280,1
+Deadband,186,1280,2
+Deadband,187,1280,0
+Deadband,188,1280,1
+Deadband,189,1280,1
+Deadband,190,1280,1
+Deadband,191,1280,1
+Deadband,192,1280,3
+Deadband,193,1280,3
+Deadband,194,1280,2
+Deadband,195,1280,1
+Deadband,196,1280,5
+Deadband,197,1280,2
+Deadband,198,1280,2
+Deadband,199,1280,1
+Deadband,200,1280,1
+Deadband,201,1280,2
+Deadband,202,1280,2
+Deadband,203,1280,4
+Deadband,204,1280,2
+Deadband,205,1280,4
+Deadband,206,1280,2
+Deadband,207,1280,2
+Deadband,208,1280,2
+Deadband,209,1280,1
+Deadband,210,1280,0
+Deadband,211,1280,2
+Deadband,212,1280,1
+Deadband,213,1280,2
+Deadband,214,1280,2
+Deadband,215,1280,0
+Deadband,216,1280,2
+Deadband,217,1280,1
+Deadband,218,1280,3
+Deadband,219,1280,2
+Deadband,220,1280,2
+Deadband,221,1280,2
+Deadband,222,1280,1
+Deadband,223,1280,3
+Deadband,224,1280,0
+Deadband,225,1280,1
+Deadband,226,1280,1
+Deadband,227,1280,0
+Deadband,228,1280,1
+Deadband,229,1280,2
+Deadband,230,1280,3
+Deadband,231,1280,1
+Deadband,232,1280,2
+Deadband,233,1280,0
+Deadband,234,1280,0
+Deadband,235,1280,1
+Deadband,236,1280,2
+Deadband,237,1280,0
+Deadband,238,1280,0
+Deadband,239,1280,2
+Deadband,240,1280,1
+Deadband,241,1280,1
+Deadband,242,1280,2
+Deadband,243,1280,2
+Deadband,244,1280,3
+Deadband,245,1280,1
+Deadband,246,1280,2
+Deadband,247,1280,3
+Deadband,248,1280,0
+Deadband,249,1280,1
+Deadband,250,1280,0
+Deadband,251,1280,3
+Deadband,252,1280,3
+Deadband,253,1280,4
+Deadband,254,1280,0
+Deadband,255,1280,1
+Deadband,256,1280,1
+Deadband,257,1280,2
+Deadband,258,1280,0
+Deadband,259,1280,0
+Deadband,260,1280,3
+Deadband,261,1280,2
+Deadband,262,1280,3
+Deadband,263,1280,1
+Deadband,264,1280,2
+Deadband,265,1280,0
+Deadband,266,1280,1
+Deadband,267,1280,0
+Deadband,268,1280,2
+Deadband,269,1280,0
+Deadband,270,1280,3
+Deadband,271,1280,0
+Deadband,272,1280,4
+Deadband,273,1280,4
+Deadband,274,1280,1
+Deadband,275,1280,1
+Deadband,276,1280,2
+Deadband,277,1280,2
+Deadband,278,1280,0
+Deadband,279,1280,3
+Deadband,280,1280,2
+Deadband,281,1280,2
+Deadband,282,1280,1
+Deadband,283,1280,0
+Deadband,284,1280,0
+Deadband,285,1280,1
+Deadband,286,1280,2
+Deadband,287,1280,2
+Deadband,288,1280,2
+Deadband,289,1280,2
+Deadband,290,1280,3
+Deadband,291,1280,1
+Deadband,292,1280,3
+Deadband,293,1280,2
+Deadband,294,1280,2
+Deadband,295,1280,2
+Deadband,296,1280,0
+Deadband,297,1280,3
+Deadband,298,1280,0
+Deadband,299,1280,2
+Deadband,300,1280,3
+Deadband,301,1280,2
+Deadband,302,1280,0
+Deadband,303,1280,2
+Deadband,304,1280,1
+Deadband,305,1280,2
+Deadband,306,1280,1
+Deadband,307,1280,0
+Deadband,308,1280,1
+Deadband,309,1280,1
+Deadband,310,1280,1
+Deadband,311,1280,1
+Deadband,312,1280,6
+Deadband,313,1280,0
+Deadband,314,1280,1
+Deadband,315,1280,2
+Deadband,316,1280,0
+Deadband,317,1280,2
+Deadband,318,1280,0
+Deadband,319,1280,1
+Deadband,320,1280,1
+Deadband,321,1280,2
+Deadband,322,1280,4
+Deadband,323,1280,2
+Deadband,324,1280,0
+Deadband,325,1280,3
+Deadband,326,1280,2
+Deadband,327,1280,3
+Deadband,328,1280,1
+Deadband,329,1280,2
+Deadband,330,1280,4
+Deadband,331,1280,1
+Deadband,332,1280,0
+Deadband,333,1280,3
+Deadband,334,1280,1
+Deadband,335,1280,3
+Deadband,336,1280,2
+Deadband,337,1280,3
+Deadband,338,1280,3
+Deadband,339,1280,0
+Deadband,340,1280,0
+Deadband,341,1280,2
+Deadband,342,1280,0
+Deadband,343,1280,1
+Deadband,344,1280,3
+Deadband,345,1280,1
+Deadband,346,1280,4
+Deadband,347,1280,0
+Deadband,348,1280,2
+Deadband,349,1280,1
+Deadband,350,1280,3
+Deadband,351,1280,2
+Deadband,352,1280,1
+Deadband,353,1280,0
+Deadband,354,1280,2
+Deadband,355,1280,5
+Deadband,356,1280,1
+Deadband,357,1280,2
+Deadband,358,1280,0
+Deadband,359,1280,1
+Deadband,360,1280,4
+Deadband,361,1280,3
+Deadband,362,1280,2
+Deadband,363,1280,4
+Deadband,364,1280,0
+Deadband,365,1280,5
+Deadband,366,1280,2
+Deadband,367,1280,0
+Deadband,368,1280,2
+Deadband,369,1280,0
+Deadband,370,1280,3
+Deadband,371,1280,2
+Deadband,372,1280,3
+Deadband,373,1280,0
+Deadband,374,1280,4
+Deadband,375,1280,1
+Deadband,376,1280,2
+Deadband,377,1280,3
+Deadband,378,1280,1
+Deadband,379,1280,1
+Deadband,380,1280,0
+Deadband,381,1280,3
+Deadband,382,1280,0
+Deadband,383,1280,4
+Deadband,384,1280,2
+Deadband,385,1280,0
+Deadband,386,1280,2
+Deadband,387,1280,2
+Deadband,388,1280,0
+Deadband,389,1280,1
+Deadband,390,1280,1
+Deadband,391,1280,1
+Deadband,392,1280,1
+Deadband,393,1280,2
+Deadband,394,1280,0
+Deadband,395,1280,0
+Deadband,396,1280,1
+Deadband,397,1280,1
+Deadband,398,1280,0
+Deadband,399,1280,0
+Deadband,400,1280,3
+Deadband,401,1280,1
+Deadband,402,1280,1
+Deadband,403,1280,1
+Deadband,404,1280,1
+Deadband,405,1280,1
+Deadband,406,1280,0
+Deadband,407,1280,1
+Deadband,408,1280,0
+Deadband,409,1280,0
+Deadband,410,1280,2
+Deadband,411,1280,0
+Deadband,412,1280,1
+Deadband,413,1280,2
+Deadband,414,1280,2
+Deadband,415,1280,0
+Deadband,416,1280,2
+Deadband,417,1280,2
+Deadband,418,1280,2
+Deadband,419,1280,2
+Deadband,420,1280,2
+Deadband,421,1280,1
+Deadband,422,1280,0
+Deadband,423,1280,1
+Deadband,424,1280,4
+Deadband,425,1280,1
+Deadband,426,1280,2
+Deadband,427,1280,1
+Deadband,428,1280,3
+Deadband,429,1280,0
+Deadband,430,1280,5
+Deadband,431,1280,2
+Deadband,432,1280,1
+Deadband,433,1280,0
+Deadband,434,1280,1
+Deadband,435,1280,1
+Deadband,436,1280,4
+Deadband,437,1280,1
+Deadband,438,1280,2
+Deadband,439,1280,1
+Deadband,440,1280,0
+Deadband,441,1280,1
+Deadband,442,1280,1
+Deadband,443,1280,1
+Deadband,444,1280,1
+Deadband,445,1280,1
+Deadband,446,1280,2
+Deadband,447,1280,1
+Deadband,448,1280,2
+Deadband,449,1280,1
+Deadband,450,1280,0
+Deadband,451,1280,3
+Deadband,452,1280,2
+Deadband,453,1280,2
+Deadband,454,1280,0
+Deadband,455,1280,0
+Deadband,456,1280,1
+Deadband,457,1280,4
+Deadband,458,1280,0
+Deadband,459,1280,1
+Deadband,460,1280,1
+Deadband,461,1280,0
+Deadband,462,1280,4
+Deadband,463,1280,1
+Deadband,464,1280,2
+Deadband,465,1280,3
+Deadband,466,1280,0
+Deadband,467,1280,1
+Deadband,468,1280,0
+Deadband,469,1280,4
+Deadband,470,1280,2
+Deadband,471,1280,1
+Deadband,472,1280,0
+Deadband,473,1280,0
+Deadband,474,1280,6
+Deadband,475,1280,4
+Deadband,476,1280,1
+Deadband,477,1280,1
+Deadband,478,1280,1
+Deadband,479,1280,4
+Deadband,480,1280,0
+Deadband,481,1280,4
+Deadband,482,1280,2
+Deadband,483,1280,1
+Deadband,484,1280,1
+Deadband,485,1280,2
+Deadband,486,1280,0
+Deadband,487,1280,1
+Deadband,488,1280,1
+Deadband,489,1280,0
+Deadband,490,1280,1
+Deadband,491,1280,2
+Deadband,492,1280,2
+Deadband,493,1280,4
+Deadband,494,1280,1
+Deadband,495,1280,1
+Deadband,496,1280,1
+Deadband,497,1280,3
+Deadband,498,1280,3
+Deadband,499,1280,2
+Deadband,500,1280,1
+Deadband,501,1280,2
+Deadband,502,1280,1
+Deadband,503,1280,0
+Deadband,504,1280,4
+Deadband,505,1280,4
+Deadband,506,1280,4
+Deadband,507,1280,2
+Deadband,508,1280,1
+Deadband,509,1280,0
+Deadband,510,1280,0
+Deadband,511,1280,2
+Deadband,512,1280,1
+Deadband,513,1280,2
+Deadband,514,1280,2
+Deadband,515,1280,0
+Deadband,516,1280,2
+Deadband,517,1280,2
+Deadband,518,1280,6
+Deadband,519,1280,4
+Deadband,520,1280,0
+Deadband,521,1280,2
+Deadband,522,1280,0
+Deadband,523,1280,0
+Deadband,524,1280,2
+Deadband,525,1280,2
+Deadband,526,1280,1
+Deadband,527,1280,3
+Deadband,528,1280,2
+Deadband,529,1280,3
+Deadband,530,1280,0
+Deadband,531,1280,1
+Deadband,532,1280,1
+Deadband,533,1280,1
+Deadband,534,1280,1
+Deadband,535,1280,2
+Deadband,536,1280,1
+Deadband,537,1280,2
+Deadband,538,1280,2
+Deadband,539,1280,3
+Deadband,540,1280,3
+Deadband,541,1280,1
+Deadband,542,1280,0
+Deadband,543,1280,4
+Deadband,544,1280,1
+Deadband,545,1280,5
+Deadband,546,1280,2
+Deadband,547,1280,2
+Deadband,548,1280,2
+Deadband,549,1280,4
+Deadband,550,1280,0
+Deadband,551,1280,1
+Deadband,552,1280,3
+Deadband,553,1280,3
+Deadband,554,1280,3
+Deadband,555,1280,1
+Deadband,556,1280,3
+Deadband,557,1280,1
+Deadband,558,1280,0
+Deadband,559,1280,2
+Deadband,560,1280,2
+Deadband,561,1280,3
+Deadband,562,1280,0
+Deadband,563,1280,3
+Deadband,564,1280,3
+Deadband,565,1280,2
+Deadband,566,1280,1
+Deadband,567,1280,0
+Deadband,568,1280,2
+Deadband,569,1280,1
+Deadband,570,1280,2
+Deadband,571,1280,2
+Deadband,572,1280,0
+Deadband,573,1280,1
+Deadband,574,1280,2
+Deadband,575,1280,3
+Deadband,576,1280,0
+Deadband,577,1280,3
+Deadband,578,1280,1
+Deadband,579,1280,2
+Deadband,580,1280,3
+Deadband,581,1280,1
+Deadband,582,1280,0
+Deadband,583,1280,1
+Deadband,584,1280,3
+Deadband,585,1280,1
+Deadband,586,1280,3
+Deadband,587,1280,1
+Deadband,588,1280,0
+Deadband,589,1280,1
+Deadband,590,1280,3
+Deadband,591,1280,2
+Deadband,592,1280,1
+Deadband,593,1280,2
+Deadband,594,1280,1
+Deadband,595,1280,4
+Deadband,596,1280,3
+Deadband,597,1280,1
+Deadband,598,1280,3
+Deadband,599,1280,0
+Deadband,600,1280,2
+Deadband,601,1280,0
+Deadband,602,1280,2
+Deadband,603,1280,0
+Deadband,604,1280,3
+Deadband,605,1280,2
+Deadband,606,1280,2
+Deadband,607,1280,0
+Deadband,608,1280,2
+Deadband,609,1280,1
+Deadband,610,1280,2
+Deadband,611,1280,0
+Deadband,612,1280,2
+Deadband,613,1280,3
+Deadband,614,1280,5
+Deadband,615,1280,5
+Deadband,616,1280,0
+Deadband,617,1280,0
+Deadband,618,1280,1
+Deadband,619,1280,2
+Deadband,620,1280,1
+Deadband,621,1280,3
+Deadband,622,1280,1
+Deadband,623,1280,1
+Deadband,624,1280,0
+Deadband,625,1280,1
+Deadband,626,1280,1
+Deadband,627,1280,3
+Deadband,628,1280,1
+Deadband,629,1280,1
+Deadband,630,1280,2
+Deadband,631,1280,0
+Deadband,632,1280,2
+Deadband,633,1280,1
+Deadband,634,1280,2
+Deadband,635,1280,4
+Deadband,636,1280,4
+Deadband,637,1280,2
+Deadband,638,1280,2
+Deadband,639,1280,0
+Deadband,640,1280,3
+Deadband,641,1280,1
+Deadband,642,1280,2
+Deadband,643,1280,2
+Deadband,644,1280,1
+Deadband,645,1280,1
+Deadband,646,1280,0
+Deadband,647,1280,2
+Deadband,648,1280,1
+Deadband,649,1280,2
+Deadband,650,1280,2
+Deadband,651,1280,1
+Deadband,652,1280,0
+Deadband,653,1280,1
+Deadband,654,1280,0
+Deadband,655,1280,3
+Deadband,656,1280,1
+Deadband,657,1280,3
+Deadband,658,1280,2
+Deadband,659,1280,3
+Deadband,660,1280,2
+Deadband,661,1280,2
+Deadband,662,1280,3
+Deadband,663,1280,1
+Deadband,664,1280,2
+Deadband,665,1280,1
+Deadband,666,1280,1
+Deadband,667,1280,0
+Deadband,668,1280,1
+Deadband,669,1280,2
+Deadband,670,1280,3
+Deadband,671,1280,3
+Deadband,672,1280,1
+Deadband,673,1280,0
+Deadband,674,1280,1
+Deadband,675,1280,2
+Deadband,676,1280,1
+Deadband,677,1280,1
+Deadband,678,1280,1
+Deadband,679,1280,2
+Deadband,680,1280,1
+Deadband,681,1280,1
+Deadband,682,1280,1
+Deadband,683,1280,3
+Deadband,684,1280,2
+Deadband,685,1280,2
+Deadband,686,1280,0
+Deadband,687,1280,3
+Deadband,688,1280,5
+Deadband,689,1280,1
+Deadband,690,1280,1
+Deadband,691,1280,0
+Deadband,692,1280,2
+Deadband,693,1280,2
+Deadband,694,1280,1
+Deadband,695,1280,1
+Deadband,696,1280,0
+Deadband,697,1280,5
+Deadband,698,1280,1
+Deadband,699,1280,0
+Deadband,700,1280,2
+Deadband,701,1280,4
+Deadband,702,1280,2
+Deadband,703,1280,2
+Deadband,704,1280,5
+Deadband,705,1280,1
+Deadband,706,1280,2
+Deadband,707,1280,2
+Deadband,708,1280,1
+Deadband,709,1280,2
+Deadband,710,1280,1
+Deadband,711,1280,3
+Deadband,712,1280,1
+Deadband,713,1280,0
+Deadband,714,1280,1
+Deadband,715,1280,1
+Deadband,716,1280,2
+Deadband,717,1280,0
+Deadband,718,1280,3
+Deadband,719,1280,1
+Deadband,720,1280,0
+Deadband,721,1280,1
+Deadband,722,1280,1
+Deadband,723,1280,1
+Deadband,724,1280,2
+Deadband,725,1280,2
+Deadband,726,1280,1
+Deadband,727,1280,1
+Deadband,728,1280,0
+Deadband,729,1280,4
+Deadband,730,1280,2
+Deadband,731,1280,4
+Deadband,732,1280,0
+Deadband,733,1280,2
+Deadband,734,1280,3
+Deadband,735,1280,1
+Deadband,736,1280,1
+Deadband,737,1280,2
+Deadband,738,1280,4
+Deadband,739,1280,2
+Deadband,740,1280,0
+Deadband,741,1280,1
+Deadband,742,1280,0
+Deadband,743,1280,0
+Deadband,744,1280,1
+Deadband,745,1280,3
+Deadband,746,1280,2
+Deadband,747,1280,1
+Deadband,748,1280,1
+Deadband,749,1280,4
+Deadband,750,1280,2
+Deadband,751,1280,0
+Deadband,752,1280,5
+Deadband,753,1280,2
+Deadband,754,1280,0
+Deadband,755,1280,1
+Deadband,756,1280,0
+Deadband,757,1280,1
+Deadband,758,1280,2
+Deadband,759,1280,0
+Deadband,760,1280,2
+Deadband,761,1280,3
+Deadband,762,1280,1
+Deadband,763,1280,0
+Deadband,764,1280,1
+Deadband,765,1280,1
+Deadband,766,1280,1
+Deadband,767,1280,0
+Deadband,768,1280,2
+Deadband,769,1280,1
+Deadband,770,1280,2
+Deadband,771,1280,3
+Deadband,772,1280,0
+Deadband,773,1280,9
+Deadband,774,1280,2
+Deadband,775,1280,0
+Deadband,776,1280,0
+Deadband,777,1280,3
+Deadband,778,1280,0
+Deadband,779,1280,4
+Deadband,780,1280,4
+Deadband,781,1280,1
+Deadband,782,1280,1
+Deadband,783,1280,3
+Deadband,784,1280,3
+Deadband,785,1280,1
+Deadband,786,1280,1
+Deadband,787,1280,4
+Deadband,788,1280,1
+Deadband,789,1280,2
+Deadband,790,1280,2
+Deadband,791,1280,1
+Deadband,792,1280,2
+Deadband,793,1280,1
+Deadband,794,1280,4
+Deadband,795,1280,2
+Deadband,796,1280,4
+Deadband,797,1280,0
+Deadband,798,1280,3
+Deadband,799,1280,1
+Deadband,800,1280,1
+Deadband,801,1280,2
+Deadband,802,1280,1
+Deadband,803,1280,2
+Deadband,804,1280,1
+Deadband,805,1280,2
+Deadband,806,1280,2
+Deadband,807,1280,3
+Deadband,808,1280,0
+Deadband,809,1280,1
+Deadband,810,1280,1
+Deadband,811,1280,0
+Deadband,812,1280,0
+Deadband,813,1280,0
+Deadband,814,1280,1
+Deadband,815,1280,1
+Deadband,816,1280,3
+Deadband,817,1280,1
+Deadband,818,1280,4
+Deadband,819,1280,0
+Deadband,820,1280,0
+Deadband,821,1280,3
+Deadband,822,1280,0
+Deadband,823,1280,0
+Deadband,824,1280,2
+Deadband,825,1280,0
+Deadband,826,1280,2
+Deadband,827,1280,0
+Deadband,828,1280,1
+Deadband,829,1280,1
+Deadband,830,1280,2
+Deadband,831,1280,2
+Deadband,832,1280,1
+Deadband,833,1280,7
+Deadband,834,1280,3
+Deadband,835,1280,2
+Deadband,836,1280,0
+Deadband,837,1280,1
+Deadband,838,1280,0
+Deadband,839,1280,2
+Deadband,840,1280,6
+Deadband,841,1280,2
+Deadband,842,1280,2
+Deadband,843,1280,1
+Deadband,844,1280,0
+Deadband,845,1280,3
+Deadband,846,1280,1
+Deadband,847,1280,0
+Deadband,848,1280,2
+Deadband,849,1280,3
+Deadband,850,1280,1
+Deadband,851,1280,2
+Deadband,852,1280,3
+Deadband,853,1280,3
+Deadband,854,1280,1
+Deadband,855,1280,3
+Deadband,856,1280,3
+Deadband,857,1280,1
+Deadband,858,1280,4
+Deadband,859,1280,1
+Deadband,860,1280,2
+Deadband,861,1280,1
+Deadband,862,1280,1
+Deadband,863,1280,0
+Deadband,864,1280,2
+Deadband,865,1280,1
+Deadband,866,1280,1
+Deadband,867,1280,0
+Deadband,868,1280,3
+Deadband,869,1280,0
+Deadband,870,1280,3
+Deadband,871,1280,3
+Deadband,872,1280,1
+Deadband,873,1280,1
+Deadband,874,1280,3
+Deadband,875,1280,6
+Deadband,876,1280,2
+Deadband,877,1280,1
+Deadband,878,1280,1
+Deadband,879,1280,2
+Deadband,880,1280,4
+Deadband,881,1280,2
+Deadband,882,1280,3
+Deadband,883,1280,2
+Deadband,884,1280,2
+Deadband,885,1280,1
+Deadband,886,1280,4
+Deadband,887,1280,2
+Deadband,888,1280,1
+Deadband,889,1280,0
+Deadband,890,1280,2
+Deadband,891,1280,2
+Deadband,892,1280,1
+Deadband,893,1280,1
+Deadband,894,1280,2
+Deadband,895,1280,0
+Deadband,896,1280,0
+Deadband,897,1280,1
+Deadband,898,1280,3
+Deadband,899,1280,2
+Deadband,900,1280,2
+Deadband,901,1280,2
+Deadband,902,1280,1
+Deadband,903,1280,0
+Deadband,904,1280,2
+Deadband,905,1280,4
+Deadband,906,1280,0
+Deadband,907,1280,0
+Deadband,908,1280,1
+Deadband,909,1280,0
+Deadband,910,1280,1
+Deadband,911,1280,3
+Deadband,912,1280,1
+Deadband,913,1280,3
+Deadband,914,1280,1
+Deadband,915,1280,2
+Deadband,916,1280,1
+Deadband,917,1280,3
+Deadband,918,1280,2
+Deadband,919,1280,1
+Deadband,920,1280,0
+Deadband,921,1280,0
+Deadband,922,1280,0
+Deadband,923,1280,2
+Deadband,924,1280,1
+Deadband,925,1280,2
+Deadband,926,1280,1
+Deadband,927,1280,2
+Deadband,928,1280,1
+Deadband,929,1280,3
+Deadband,930,1280,3
+Deadband,931,1280,1
+Deadband,932,1280,2
+Deadband,933,1280,4
+Deadband,934,1280,1
+Deadband,935,1280,2
+Deadband,936,1280,3
+Deadband,937,1280,1
+Deadband,938,1280,0
+Deadband,939,1280,2
+Deadband,940,1280,0
+Deadband,941,1280,2
+Deadband,942,1280,3
+Deadband,943,1280,0
+Deadband,944,1280,2
+Deadband,945,1280,3
+Deadband,946,1280,3
+Deadband,947,1280,4
+Deadband,948,1280,3
+Deadband,949,1280,4
+Deadband,950,1280,3
+Deadband,951,1280,2
+Deadband,952,1280,1
+Deadband,953,1280,2
+Deadband,954,1280,0
+Deadband,955,1280,0
+Deadband,956,1280,0
+Deadband,957,1280,0
+Deadband,958,1280,1
+Deadband,959,1280,3
+Deadband,960,1280,2
+Deadband,961,1280,1
+Deadband,962,1280,3
+Deadband,963,1280,2
+Deadband,964,1280,1
+Deadband,965,1280,5
+Deadband,966,1280,3
+Deadband,967,1280,2
+Deadband,968,1280,4
+Deadband,969,1280,1
+Deadband,970,1280,0
+Deadband,971,1280,2
+Deadband,972,1280,2
+Deadband,973,1280,1
+Deadband,974,1280,2
+Deadband,975,1280,0
+Deadband,976,1280,1
+Deadband,977,1280,1
+Deadband,978,1280,0
+Deadband,979,1280,0
+Deadband,980,1280,2
+Deadband,981,1280,2
+Deadband,982,1280,2
+Deadband,983,1280,1
+Deadband,984,1280,3
+Deadband,985,1280,1
+Deadband,986,1280,2
+Deadband,987,1280,4
+Deadband,988,1280,0
+Deadband,989,1280,2
+Deadband,990,1280,0
+Deadband,991,1280,3
+Deadband,992,1280,2
+Deadband,993,1280,1
+Deadband,994,1280,1
+Deadband,995,1280,2
+Deadband,996,1280,1
+Deadband,997,1280,0
+Deadband,998,1280,1
+Deadband,999,1280,2
+Q-learning,0,1280,2
+Q-learning,1,1280,1
+Q-learning,2,1280,3
+Q-learning,3,1280,0
+Q-learning,4,1280,0
+Q-learning,5,1280,4
+Q-learning,6,1280,2
+Q-learning,7,1280,2
+Q-learning,8,1280,2
+Q-learning,9,1280,2
+Q-learning,10,1280,2
+Q-learning,11,1280,1
+Q-learning,12,1280,0
+Q-learning,13,1280,2
+Q-learning,14,1280,1
+Q-learning,15,1280,2
+Q-learning,16,1280,2
+Q-learning,17,1280,3
+Q-learning,18,1280,2
+Q-learning,19,1280,1
+Q-learning,20,1280,2
+Q-learning,21,1280,1
+Q-learning,22,1280,0
+Q-learning,23,1280,1
+Q-learning,24,1280,1
+Q-learning,25,1280,1
+Q-learning,26,1280,1
+Q-learning,27,1280,0
+Q-learning,28,1280,2
+Q-learning,29,1280,1
+Q-learning,30,1280,0
+Q-learning,31,1280,1
+Q-learning,32,1280,3
+Q-learning,33,1280,0
+Q-learning,34,1280,1
+Q-learning,35,1280,0
+Q-learning,36,1280,1
+Q-learning,37,1280,2
+Q-learning,38,1280,3
+Q-learning,39,1280,3
+Q-learning,40,1280,2
+Q-learning,41,1280,2
+Q-learning,42,1280,3
+Q-learning,43,1280,1
+Q-learning,44,1280,1
+Q-learning,45,1280,4
+Q-learning,46,1280,2
+Q-learning,47,1280,6
+Q-learning,48,1280,3
+Q-learning,49,1280,1
+Q-learning,50,1280,3
+Q-learning,51,1280,3
+Q-learning,52,1280,1
+Q-learning,53,1280,2
+Q-learning,54,1280,1
+Q-learning,55,1280,1
+Q-learning,56,1280,1
+Q-learning,57,1280,3
+Q-learning,58,1280,1
+Q-learning,59,1280,2
+Q-learning,60,1280,0
+Q-learning,61,1280,3
+Q-learning,62,1280,1
+Q-learning,63,1280,0
+Q-learning,64,1280,1
+Q-learning,65,1280,2
+Q-learning,66,1280,3
+Q-learning,67,1280,0
+Q-learning,68,1280,0
+Q-learning,69,1280,2
+Q-learning,70,1280,1
+Q-learning,71,1280,2
+Q-learning,72,1280,0
+Q-learning,73,1280,0
+Q-learning,74,1280,0
+Q-learning,75,1280,2
+Q-learning,76,1280,3
+Q-learning,77,1280,1
+Q-learning,78,1280,1
+Q-learning,79,1280,2
+Q-learning,80,1280,2
+Q-learning,81,1280,0
+Q-learning,82,1280,0
+Q-learning,83,1280,2
+Q-learning,84,1280,0
+Q-learning,85,1280,0
+Q-learning,86,1280,0
+Q-learning,87,1280,0
+Q-learning,88,1280,1
+Q-learning,89,1280,3
+Q-learning,90,1280,1
+Q-learning,91,1280,2
+Q-learning,92,1280,3
+Q-learning,93,1280,1
+Q-learning,94,1280,1
+Q-learning,95,1280,1
+Q-learning,96,1280,1
+Q-learning,97,1280,2
+Q-learning,98,1280,2
+Q-learning,99,1280,3
+Q-learning,100,1280,2
+Q-learning,101,1280,0
+Q-learning,102,1280,1
+Q-learning,103,1280,1
+Q-learning,104,1280,2
+Q-learning,105,1280,2
+Q-learning,106,1280,1
+Q-learning,107,1280,0
+Q-learning,108,1280,3
+Q-learning,109,1280,3
+Q-learning,110,1280,0
+Q-learning,111,1280,0
+Q-learning,112,1280,1
+Q-learning,113,1280,3
+Q-learning,114,1280,0
+Q-learning,115,1280,2
+Q-learning,116,1280,0
+Q-learning,117,1280,3
+Q-learning,118,1280,0
+Q-learning,119,1280,4
+Q-learning,120,1280,0
+Q-learning,121,1280,1
+Q-learning,122,1280,2
+Q-learning,123,1280,0
+Q-learning,124,1280,0
+Q-learning,125,1280,1
+Q-learning,126,1280,1
+Q-learning,127,1280,0
+Q-learning,128,1280,1
+Q-learning,129,1280,1
+Q-learning,130,1280,3
+Q-learning,131,1280,3
+Q-learning,132,1280,1
+Q-learning,133,1280,1
+Q-learning,134,1280,2
+Q-learning,135,1280,2
+Q-learning,136,1280,0
+Q-learning,137,1280,3
+Q-learning,138,1280,0
+Q-learning,139,1280,0
+Q-learning,140,1280,0
+Q-learning,141,1280,1
+Q-learning,142,1280,2
+Q-learning,143,1280,2
+Q-learning,144,1280,2
+Q-learning,145,1280,1
+Q-learning,146,1280,0
+Q-learning,147,1280,2
+Q-learning,148,1280,1
+Q-learning,149,1280,4
+Q-learning,150,1280,3
+Q-learning,151,1280,0
+Q-learning,152,1280,0
+Q-learning,153,1280,3
+Q-learning,154,1280,4
+Q-learning,155,1280,2
+Q-learning,156,1280,1
+Q-learning,157,1280,2
+Q-learning,158,1280,2
+Q-learning,159,1280,0
+Q-learning,160,1280,2
+Q-learning,161,1280,2
+Q-learning,162,1280,0
+Q-learning,163,1280,0
+Q-learning,164,1280,1
+Q-learning,165,1280,1
+Q-learning,166,1280,2
+Q-learning,167,1280,1
+Q-learning,168,1280,3
+Q-learning,169,1280,2
+Q-learning,170,1280,2
+Q-learning,171,1280,1
+Q-learning,172,1280,4
+Q-learning,173,1280,3
+Q-learning,174,1280,2
+Q-learning,175,1280,1
+Q-learning,176,1280,2
+Q-learning,177,1280,1
+Q-learning,178,1280,1
+Q-learning,179,1280,2
+Q-learning,180,1280,2
+Q-learning,181,1280,2
+Q-learning,182,1280,2
+Q-learning,183,1280,2
+Q-learning,184,1280,2
+Q-learning,185,1280,2
+Q-learning,186,1280,0
+Q-learning,187,1280,2
+Q-learning,188,1280,0
+Q-learning,189,1280,0
+Q-learning,190,1280,1
+Q-learning,191,1280,2
+Q-learning,192,1280,1
+Q-learning,193,1280,0
+Q-learning,194,1280,0
+Q-learning,195,1280,0
+Q-learning,196,1280,1
+Q-learning,197,1280,2
+Q-learning,198,1280,2
+Q-learning,199,1280,3
+Q-learning,200,1280,0
+Q-learning,201,1280,1
+Q-learning,202,1280,1
+Q-learning,203,1280,2
+Q-learning,204,1280,1
+Q-learning,205,1280,4
+Q-learning,206,1280,0
+Q-learning,207,1280,0
+Q-learning,208,1280,4
+Q-learning,209,1280,2
+Q-learning,210,1280,1
+Q-learning,211,1280,3
+Q-learning,212,1280,3
+Q-learning,213,1280,1
+Q-learning,214,1280,2
+Q-learning,215,1280,0
+Q-learning,216,1280,1
+Q-learning,217,1280,2
+Q-learning,218,1280,6
+Q-learning,219,1280,1
+Q-learning,220,1280,3
+Q-learning,221,1280,0
+Q-learning,222,1280,1
+Q-learning,223,1280,1
+Q-learning,224,1280,0
+Q-learning,225,1280,3
+Q-learning,226,1280,0
+Q-learning,227,1280,0
+Q-learning,228,1280,2
+Q-learning,229,1280,1
+Q-learning,230,1280,2
+Q-learning,231,1280,0
+Q-learning,232,1280,1
+Q-learning,233,1280,3
+Q-learning,234,1280,1
+Q-learning,235,1280,3
+Q-learning,236,1280,2
+Q-learning,237,1280,1
+Q-learning,238,1280,1
+Q-learning,239,1280,4
+Q-learning,240,1280,2
+Q-learning,241,1280,1
+Q-learning,242,1280,4
+Q-learning,243,1280,1
+Q-learning,244,1280,5
+Q-learning,245,1280,3
+Q-learning,246,1280,4
+Q-learning,247,1280,2
+Q-learning,248,1280,0
+Q-learning,249,1280,3
+Q-learning,250,1280,2
+Q-learning,251,1280,2
+Q-learning,252,1280,0
+Q-learning,253,1280,3
+Q-learning,254,1280,0
+Q-learning,255,1280,2
+Q-learning,256,1280,0
+Q-learning,257,1280,4
+Q-learning,258,1280,3
+Q-learning,259,1280,1
+Q-learning,260,1280,3
+Q-learning,261,1280,0
+Q-learning,262,1280,1
+Q-learning,263,1280,3
+Q-learning,264,1280,1
+Q-learning,265,1280,1
+Q-learning,266,1280,2
+Q-learning,267,1280,2
+Q-learning,268,1280,1
+Q-learning,269,1280,1
+Q-learning,270,1280,4
+Q-learning,271,1280,2
+Q-learning,272,1280,0
+Q-learning,273,1280,3
+Q-learning,274,1280,0
+Q-learning,275,1280,1
+Q-learning,276,1280,0
+Q-learning,277,1280,3
+Q-learning,278,1280,0
+Q-learning,279,1280,1
+Q-learning,280,1280,2
+Q-learning,281,1280,4
+Q-learning,282,1280,4
+Q-learning,283,1280,5
+Q-learning,284,1280,2
+Q-learning,285,1280,1
+Q-learning,286,1280,1
+Q-learning,287,1280,4
+Q-learning,288,1280,5
+Q-learning,289,1280,0
+Q-learning,290,1280,1
+Q-learning,291,1280,2
+Q-learning,292,1280,2
+Q-learning,293,1280,0
+Q-learning,294,1280,5
+Q-learning,295,1280,3
+Q-learning,296,1280,1
+Q-learning,297,1280,1
+Q-learning,298,1280,2
+Q-learning,299,1280,3
+Q-learning,300,1280,1
+Q-learning,301,1280,0
+Q-learning,302,1280,5
+Q-learning,303,1280,2
+Q-learning,304,1280,3
+Q-learning,305,1280,0
+Q-learning,306,1280,1
+Q-learning,307,1280,1
+Q-learning,308,1280,0
+Q-learning,309,1280,2
+Q-learning,310,1280,1
+Q-learning,311,1280,2
+Q-learning,312,1280,2
+Q-learning,313,1280,2
+Q-learning,314,1280,1
+Q-learning,315,1280,4
+Q-learning,316,1280,3
+Q-learning,317,1280,0
+Q-learning,318,1280,2
+Q-learning,319,1280,0
+Q-learning,320,1280,2
+Q-learning,321,1280,0
+Q-learning,322,1280,2
+Q-learning,323,1280,2
+Q-learning,324,1280,4
+Q-learning,325,1280,3
+Q-learning,326,1280,3
+Q-learning,327,1280,2
+Q-learning,328,1280,0
+Q-learning,329,1280,1
+Q-learning,330,1280,2
+Q-learning,331,1280,1
+Q-learning,332,1280,1
+Q-learning,333,1280,0
+Q-learning,334,1280,0
+Q-learning,335,1280,0
+Q-learning,336,1280,4
+Q-learning,337,1280,2
+Q-learning,338,1280,1
+Q-learning,339,1280,0
+Q-learning,340,1280,1
+Q-learning,341,1280,0
+Q-learning,342,1280,1
+Q-learning,343,1280,3
+Q-learning,344,1280,0
+Q-learning,345,1280,0
+Q-learning,346,1280,0
+Q-learning,347,1280,1
+Q-learning,348,1280,0
+Q-learning,349,1280,1
+Q-learning,350,1280,4
+Q-learning,351,1280,2
+Q-learning,352,1280,1
+Q-learning,353,1280,2
+Q-learning,354,1280,1
+Q-learning,355,1280,1
+Q-learning,356,1280,2
+Q-learning,357,1280,1
+Q-learning,358,1280,1
+Q-learning,359,1280,3
+Q-learning,360,1280,4
+Q-learning,361,1280,1
+Q-learning,362,1280,5
+Q-learning,363,1280,8
+Q-learning,364,1280,3
+Q-learning,365,1280,4
+Q-learning,366,1280,0
+Q-learning,367,1280,2
+Q-learning,368,1280,5
+Q-learning,369,1280,0
+Q-learning,370,1280,4
+Q-learning,371,1280,2
+Q-learning,372,1280,0
+Q-learning,373,1280,2
+Q-learning,374,1280,2
+Q-learning,375,1280,4
+Q-learning,376,1280,1
+Q-learning,377,1280,2
+Q-learning,378,1280,2
+Q-learning,379,1280,1
+Q-learning,380,1280,5
+Q-learning,381,1280,2
+Q-learning,382,1280,3
+Q-learning,383,1280,0
+Q-learning,384,1280,1
+Q-learning,385,1280,0
+Q-learning,386,1280,1
+Q-learning,387,1280,3
+Q-learning,388,1280,4
+Q-learning,389,1280,3
+Q-learning,390,1280,3
+Q-learning,391,1280,2
+Q-learning,392,1280,2
+Q-learning,393,1280,2
+Q-learning,394,1280,7
+Q-learning,395,1280,4
+Q-learning,396,1280,1
+Q-learning,397,1280,2
+Q-learning,398,1280,0
+Q-learning,399,1280,3
+Q-learning,400,1280,1
+Q-learning,401,1280,0
+Q-learning,402,1280,1
+Q-learning,403,1280,3
+Q-learning,404,1280,2
+Q-learning,405,1280,2
+Q-learning,406,1280,1
+Q-learning,407,1280,0
+Q-learning,408,1280,4
+Q-learning,409,1280,3
+Q-learning,410,1280,2
+Q-learning,411,1280,0
+Q-learning,412,1280,0
+Q-learning,413,1280,0
+Q-learning,414,1280,3
+Q-learning,415,1280,1
+Q-learning,416,1280,3
+Q-learning,417,1280,2
+Q-learning,418,1280,0
+Q-learning,419,1280,2
+Q-learning,420,1280,3
+Q-learning,421,1280,3
+Q-learning,422,1280,2
+Q-learning,423,1280,3
+Q-learning,424,1280,3
+Q-learning,425,1280,1
+Q-learning,426,1280,1
+Q-learning,427,1280,0
+Q-learning,428,1280,1
+Q-learning,429,1280,2
+Q-learning,430,1280,0
+Q-learning,431,1280,1
+Q-learning,432,1280,2
+Q-learning,433,1280,1
+Q-learning,434,1280,2
+Q-learning,435,1280,0
+Q-learning,436,1280,3
+Q-learning,437,1280,0
+Q-learning,438,1280,1
+Q-learning,439,1280,2
+Q-learning,440,1280,1
+Q-learning,441,1280,1
+Q-learning,442,1280,0
+Q-learning,443,1280,2
+Q-learning,444,1280,1
+Q-learning,445,1280,2
+Q-learning,446,1280,3
+Q-learning,447,1280,3
+Q-learning,448,1280,0
+Q-learning,449,1280,1
+Q-learning,450,1280,3
+Q-learning,451,1280,3
+Q-learning,452,1280,1
+Q-learning,453,1280,1
+Q-learning,454,1280,1
+Q-learning,455,1280,1
+Q-learning,456,1280,2
+Q-learning,457,1280,2
+Q-learning,458,1280,3
+Q-learning,459,1280,0
+Q-learning,460,1280,1
+Q-learning,461,1280,0
+Q-learning,462,1280,1
+Q-learning,463,1280,2
+Q-learning,464,1280,0
+Q-learning,465,1280,0
+Q-learning,466,1280,3
+Q-learning,467,1280,2
+Q-learning,468,1280,1
+Q-learning,469,1280,1
+Q-learning,470,1280,1
+Q-learning,471,1280,2
+Q-learning,472,1280,5
+Q-learning,473,1280,2
+Q-learning,474,1280,1
+Q-learning,475,1280,3
+Q-learning,476,1280,2
+Q-learning,477,1280,1
+Q-learning,478,1280,0
+Q-learning,479,1280,3
+Q-learning,480,1280,1
+Q-learning,481,1280,2
+Q-learning,482,1280,4
+Q-learning,483,1280,5
+Q-learning,484,1280,1
+Q-learning,485,1280,1
+Q-learning,486,1280,3
+Q-learning,487,1280,0
+Q-learning,488,1280,0
+Q-learning,489,1280,1
+Q-learning,490,1280,2
+Q-learning,491,1280,1
+Q-learning,492,1280,2
+Q-learning,493,1280,2
+Q-learning,494,1280,3
+Q-learning,495,1280,2
+Q-learning,496,1280,1
+Q-learning,497,1280,1
+Q-learning,498,1280,2
+Q-learning,499,1280,2
+Q-learning,500,1280,1
+Q-learning,501,1280,0
+Q-learning,502,1280,1
+Q-learning,503,1280,1
+Q-learning,504,1280,1
+Q-learning,505,1280,1
+Q-learning,506,1280,3
+Q-learning,507,1280,2
+Q-learning,508,1280,1
+Q-learning,509,1280,1
+Q-learning,510,1280,1
+Q-learning,511,1280,3
+Q-learning,512,1280,0
+Q-learning,513,1280,0
+Q-learning,514,1280,3
+Q-learning,515,1280,0
+Q-learning,516,1280,3
+Q-learning,517,1280,2
+Q-learning,518,1280,3
+Q-learning,519,1280,1
+Q-learning,520,1280,1
+Q-learning,521,1280,4
+Q-learning,522,1280,1
+Q-learning,523,1280,2
+Q-learning,524,1280,1
+Q-learning,525,1280,1
+Q-learning,526,1280,1
+Q-learning,527,1280,2
+Q-learning,528,1280,2
+Q-learning,529,1280,0
+Q-learning,530,1280,1
+Q-learning,531,1280,0
+Q-learning,532,1280,1
+Q-learning,533,1280,0
+Q-learning,534,1280,1
+Q-learning,535,1280,0
+Q-learning,536,1280,2
+Q-learning,537,1280,1
+Q-learning,538,1280,2
+Q-learning,539,1280,1
+Q-learning,540,1280,1
+Q-learning,541,1280,2
+Q-learning,542,1280,2
+Q-learning,543,1280,1
+Q-learning,544,1280,3
+Q-learning,545,1280,1
+Q-learning,546,1280,0
+Q-learning,547,1280,1
+Q-learning,548,1280,2
+Q-learning,549,1280,2
+Q-learning,550,1280,5
+Q-learning,551,1280,2
+Q-learning,552,1280,2
+Q-learning,553,1280,1
+Q-learning,554,1280,1
+Q-learning,555,1280,3
+Q-learning,556,1280,1
+Q-learning,557,1280,2
+Q-learning,558,1280,2
+Q-learning,559,1280,2
+Q-learning,560,1280,0
+Q-learning,561,1280,4
+Q-learning,562,1280,2
+Q-learning,563,1280,4
+Q-learning,564,1280,0
+Q-learning,565,1280,0
+Q-learning,566,1280,2
+Q-learning,567,1280,1
+Q-learning,568,1280,0
+Q-learning,569,1280,1
+Q-learning,570,1280,1
+Q-learning,571,1280,2
+Q-learning,572,1280,2
+Q-learning,573,1280,1
+Q-learning,574,1280,1
+Q-learning,575,1280,1
+Q-learning,576,1280,4
+Q-learning,577,1280,3
+Q-learning,578,1280,0
+Q-learning,579,1280,0
+Q-learning,580,1280,2
+Q-learning,581,1280,0
+Q-learning,582,1280,2
+Q-learning,583,1280,1
+Q-learning,584,1280,4
+Q-learning,585,1280,3
+Q-learning,586,1280,1
+Q-learning,587,1280,3
+Q-learning,588,1280,3
+Q-learning,589,1280,1
+Q-learning,590,1280,2
+Q-learning,591,1280,3
+Q-learning,592,1280,1
+Q-learning,593,1280,3
+Q-learning,594,1280,2
+Q-learning,595,1280,5
+Q-learning,596,1280,2
+Q-learning,597,1280,0
+Q-learning,598,1280,3
+Q-learning,599,1280,2
+Q-learning,600,1280,0
+Q-learning,601,1280,0
+Q-learning,602,1280,0
+Q-learning,603,1280,0
+Q-learning,604,1280,1
+Q-learning,605,1280,0
+Q-learning,606,1280,1
+Q-learning,607,1280,3
+Q-learning,608,1280,6
+Q-learning,609,1280,1
+Q-learning,610,1280,1
+Q-learning,611,1280,1
+Q-learning,612,1280,1
+Q-learning,613,1280,2
+Q-learning,614,1280,3
+Q-learning,615,1280,2
+Q-learning,616,1280,1
+Q-learning,617,1280,0
+Q-learning,618,1280,0
+Q-learning,619,1280,0
+Q-learning,620,1280,2
+Q-learning,621,1280,3
+Q-learning,622,1280,4
+Q-learning,623,1280,3
+Q-learning,624,1280,2
+Q-learning,625,1280,1
+Q-learning,626,1280,2
+Q-learning,627,1280,1
+Q-learning,628,1280,1
+Q-learning,629,1280,0
+Q-learning,630,1280,1
+Q-learning,631,1280,3
+Q-learning,632,1280,0
+Q-learning,633,1280,3
+Q-learning,634,1280,2
+Q-learning,635,1280,3
+Q-learning,636,1280,1
+Q-learning,637,1280,2
+Q-learning,638,1280,3
+Q-learning,639,1280,3
+Q-learning,640,1280,0
+Q-learning,641,1280,2
+Q-learning,642,1280,2
+Q-learning,643,1280,1
+Q-learning,644,1280,2
+Q-learning,645,1280,0
+Q-learning,646,1280,1
+Q-learning,647,1280,1
+Q-learning,648,1280,0
+Q-learning,649,1280,3
+Q-learning,650,1280,1
+Q-learning,651,1280,2
+Q-learning,652,1280,1
+Q-learning,653,1280,1
+Q-learning,654,1280,0
+Q-learning,655,1280,1
+Q-learning,656,1280,2
+Q-learning,657,1280,0
+Q-learning,658,1280,2
+Q-learning,659,1280,3
+Q-learning,660,1280,1
+Q-learning,661,1280,1
+Q-learning,662,1280,1
+Q-learning,663,1280,1
+Q-learning,664,1280,3
+Q-learning,665,1280,2
+Q-learning,666,1280,1
+Q-learning,667,1280,1
+Q-learning,668,1280,5
+Q-learning,669,1280,0
+Q-learning,670,1280,1
+Q-learning,671,1280,0
+Q-learning,672,1280,2
+Q-learning,673,1280,1
+Q-learning,674,1280,0
+Q-learning,675,1280,6
+Q-learning,676,1280,1
+Q-learning,677,1280,2
+Q-learning,678,1280,1
+Q-learning,679,1280,3
+Q-learning,680,1280,1
+Q-learning,681,1280,3
+Q-learning,682,1280,1
+Q-learning,683,1280,1
+Q-learning,684,1280,2
+Q-learning,685,1280,1
+Q-learning,686,1280,5
+Q-learning,687,1280,0
+Q-learning,688,1280,1
+Q-learning,689,1280,1
+Q-learning,690,1280,2
+Q-learning,691,1280,0
+Q-learning,692,1280,1
+Q-learning,693,1280,3
+Q-learning,694,1280,5
+Q-learning,695,1280,2
+Q-learning,696,1280,1
+Q-learning,697,1280,2
+Q-learning,698,1280,2
+Q-learning,699,1280,1
+Q-learning,700,1280,1
+Q-learning,701,1280,5
+Q-learning,702,1280,4
+Q-learning,703,1280,2
+Q-learning,704,1280,0
+Q-learning,705,1280,2
+Q-learning,706,1280,1
+Q-learning,707,1280,0
+Q-learning,708,1280,0
+Q-learning,709,1280,1
+Q-learning,710,1280,1
+Q-learning,711,1280,1
+Q-learning,712,1280,0
+Q-learning,713,1280,0
+Q-learning,714,1280,0
+Q-learning,715,1280,0
+Q-learning,716,1280,2
+Q-learning,717,1280,0
+Q-learning,718,1280,1
+Q-learning,719,1280,1
+Q-learning,720,1280,0
+Q-learning,721,1280,3
+Q-learning,722,1280,2
+Q-learning,723,1280,1
+Q-learning,724,1280,1
+Q-learning,725,1280,4
+Q-learning,726,1280,1
+Q-learning,727,1280,0
+Q-learning,728,1280,3
+Q-learning,729,1280,3
+Q-learning,730,1280,2
+Q-learning,731,1280,1
+Q-learning,732,1280,1
+Q-learning,733,1280,1
+Q-learning,734,1280,2
+Q-learning,735,1280,1
+Q-learning,736,1280,2
+Q-learning,737,1280,1
+Q-learning,738,1280,2
+Q-learning,739,1280,0
+Q-learning,740,1280,2
+Q-learning,741,1280,0
+Q-learning,742,1280,0
+Q-learning,743,1280,4
+Q-learning,744,1280,3
+Q-learning,745,1280,1
+Q-learning,746,1280,2
+Q-learning,747,1280,1
+Q-learning,748,1280,1
+Q-learning,749,1280,4
+Q-learning,750,1280,2
+Q-learning,751,1280,3
+Q-learning,752,1280,0
+Q-learning,753,1280,0
+Q-learning,754,1280,1
+Q-learning,755,1280,1
+Q-learning,756,1280,5
+Q-learning,757,1280,1
+Q-learning,758,1280,1
+Q-learning,759,1280,1
+Q-learning,760,1280,0
+Q-learning,761,1280,1
+Q-learning,762,1280,1
+Q-learning,763,1280,1
+Q-learning,764,1280,1
+Q-learning,765,1280,0
+Q-learning,766,1280,2
+Q-learning,767,1280,1
+Q-learning,768,1280,1
+Q-learning,769,1280,3
+Q-learning,770,1280,0
+Q-learning,771,1280,1
+Q-learning,772,1280,3
+Q-learning,773,1280,1
+Q-learning,774,1280,1
+Q-learning,775,1280,0
+Q-learning,776,1280,2
+Q-learning,777,1280,3
+Q-learning,778,1280,1
+Q-learning,779,1280,1
+Q-learning,780,1280,1
+Q-learning,781,1280,1
+Q-learning,782,1280,1
+Q-learning,783,1280,1
+Q-learning,784,1280,0
+Q-learning,785,1280,1
+Q-learning,786,1280,2
+Q-learning,787,1280,2
+Q-learning,788,1280,0
+Q-learning,789,1280,1
+Q-learning,790,1280,0
+Q-learning,791,1280,1
+Q-learning,792,1280,3
+Q-learning,793,1280,2
+Q-learning,794,1280,3
+Q-learning,795,1280,4
+Q-learning,796,1280,1
+Q-learning,797,1280,0
+Q-learning,798,1280,2
+Q-learning,799,1280,1
+Q-learning,800,1280,4
+Q-learning,801,1280,2
+Q-learning,802,1280,2
+Q-learning,803,1280,2
+Q-learning,804,1280,1
+Q-learning,805,1280,1
+Q-learning,806,1280,3
+Q-learning,807,1280,1
+Q-learning,808,1280,0
+Q-learning,809,1280,2
+Q-learning,810,1280,4
+Q-learning,811,1280,1
+Q-learning,812,1280,2
+Q-learning,813,1280,0
+Q-learning,814,1280,2
+Q-learning,815,1280,0
+Q-learning,816,1280,2
+Q-learning,817,1280,2
+Q-learning,818,1280,0
+Q-learning,819,1280,0
+Q-learning,820,1280,0
+Q-learning,821,1280,2
+Q-learning,822,1280,0
+Q-learning,823,1280,0
+Q-learning,824,1280,1
+Q-learning,825,1280,1
+Q-learning,826,1280,4
+Q-learning,827,1280,2
+Q-learning,828,1280,2
+Q-learning,829,1280,1
+Q-learning,830,1280,2
+Q-learning,831,1280,2
+Q-learning,832,1280,1
+Q-learning,833,1280,3
+Q-learning,834,1280,0
+Q-learning,835,1280,2
+Q-learning,836,1280,0
+Q-learning,837,1280,1
+Q-learning,838,1280,1
+Q-learning,839,1280,5
+Q-learning,840,1280,3
+Q-learning,841,1280,2
+Q-learning,842,1280,1
+Q-learning,843,1280,4
+Q-learning,844,1280,4
+Q-learning,845,1280,0
+Q-learning,846,1280,2
+Q-learning,847,1280,2
+Q-learning,848,1280,3
+Q-learning,849,1280,5
+Q-learning,850,1280,3
+Q-learning,851,1280,0
+Q-learning,852,1280,0
+Q-learning,853,1280,1
+Q-learning,854,1280,3
+Q-learning,855,1280,0
+Q-learning,856,1280,3
+Q-learning,857,1280,2
+Q-learning,858,1280,0
+Q-learning,859,1280,3
+Q-learning,860,1280,1
+Q-learning,861,1280,1
+Q-learning,862,1280,2
+Q-learning,863,1280,2
+Q-learning,864,1280,1
+Q-learning,865,1280,1
+Q-learning,866,1280,3
+Q-learning,867,1280,3
+Q-learning,868,1280,3
+Q-learning,869,1280,2
+Q-learning,870,1280,2
+Q-learning,871,1280,5
+Q-learning,872,1280,2
+Q-learning,873,1280,3
+Q-learning,874,1280,0
+Q-learning,875,1280,0
+Q-learning,876,1280,1
+Q-learning,877,1280,1
+Q-learning,878,1280,0
+Q-learning,879,1280,1
+Q-learning,880,1280,1
+Q-learning,881,1280,0
+Q-learning,882,1280,4
+Q-learning,883,1280,2
+Q-learning,884,1280,1
+Q-learning,885,1280,0
+Q-learning,886,1280,0
+Q-learning,887,1280,2
+Q-learning,888,1280,3
+Q-learning,889,1280,2
+Q-learning,890,1280,1
+Q-learning,891,1280,0
+Q-learning,892,1280,2
+Q-learning,893,1280,0
+Q-learning,894,1280,3
+Q-learning,895,1280,1
+Q-learning,896,1280,6
+Q-learning,897,1280,0
+Q-learning,898,1280,0
+Q-learning,899,1280,2
+Q-learning,900,1280,4
+Q-learning,901,1280,1
+Q-learning,902,1280,2
+Q-learning,903,1280,0
+Q-learning,904,1280,3
+Q-learning,905,1280,1
+Q-learning,906,1280,3
+Q-learning,907,1280,0
+Q-learning,908,1280,3
+Q-learning,909,1280,1
+Q-learning,910,1280,0
+Q-learning,911,1280,1
+Q-learning,912,1280,2
+Q-learning,913,1280,5
+Q-learning,914,1280,2
+Q-learning,915,1280,1
+Q-learning,916,1280,4
+Q-learning,917,1280,0
+Q-learning,918,1280,2
+Q-learning,919,1280,1
+Q-learning,920,1280,4
+Q-learning,921,1280,0
+Q-learning,922,1280,0
+Q-learning,923,1280,2
+Q-learning,924,1280,2
+Q-learning,925,1280,0
+Q-learning,926,1280,1
+Q-learning,927,1280,4
+Q-learning,928,1280,5
+Q-learning,929,1280,1
+Q-learning,930,1280,4
+Q-learning,931,1280,2
+Q-learning,932,1280,3
+Q-learning,933,1280,0
+Q-learning,934,1280,4
+Q-learning,935,1280,1
+Q-learning,936,1280,3
+Q-learning,937,1280,1
+Q-learning,938,1280,1
+Q-learning,939,1280,1
+Q-learning,940,1280,1
+Q-learning,941,1280,0
+Q-learning,942,1280,2
+Q-learning,943,1280,2
+Q-learning,944,1280,1
+Q-learning,945,1280,0
+Q-learning,946,1280,2
+Q-learning,947,1280,2
+Q-learning,948,1280,2
+Q-learning,949,1280,1
+Q-learning,950,1280,3
+Q-learning,951,1280,1
+Q-learning,952,1280,4
+Q-learning,953,1280,0
+Q-learning,954,1280,1
+Q-learning,955,1280,1
+Q-learning,956,1280,3
+Q-learning,957,1280,1
+Q-learning,958,1280,1
+Q-learning,959,1280,0
+Q-learning,960,1280,2
+Q-learning,961,1280,1
+Q-learning,962,1280,4
+Q-learning,963,1280,2
+Q-learning,964,1280,3
+Q-learning,965,1280,1
+Q-learning,966,1280,2
+Q-learning,967,1280,0
+Q-learning,968,1280,3
+Q-learning,969,1280,2
+Q-learning,970,1280,0
+Q-learning,971,1280,2
+Q-learning,972,1280,1
+Q-learning,973,1280,0
+Q-learning,974,1280,0
+Q-learning,975,1280,4
+Q-learning,976,1280,1
+Q-learning,977,1280,0
+Q-learning,978,1280,2
+Q-learning,979,1280,2
+Q-learning,980,1280,4
+Q-learning,981,1280,1
+Q-learning,982,1280,2
+Q-learning,983,1280,2
+Q-learning,984,1280,1
+Q-learning,985,1280,4
+Q-learning,986,1280,0
+Q-learning,987,1280,2
+Q-learning,988,1280,2
+Q-learning,989,1280,2
+Q-learning,990,1280,2
+Q-learning,991,1280,1
+Q-learning,992,1280,3
+Q-learning,993,1280,1
+Q-learning,994,1280,1
+Q-learning,995,1280,0
+Q-learning,996,1280,2
+Q-learning,997,1280,2
+Q-learning,998,1280,1
+Q-learning,999,1280,2

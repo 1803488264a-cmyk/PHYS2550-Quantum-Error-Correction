@@ -1,0 +1,4 @@
+Stim 1.16.0, PyMatching 2.4.0, torch 2.15.0+cpu
+d=3: 725 errors (archived 725)
+d=5: 4850 errors (archived 4850)
+d=7: 13099 errors (archived 13099)

@@ -1,0 +1,8 @@
+Q minus No action, percentage points: -0.295861 [-0.310194, -0.281529]
+Q minus Deadband, percentage points: 0.000188 [0.000098, 0.000279]
+Validation-selected deadband: 0.250
+              mean_p    active      cost
+policy                                  
+Deadband    0.003345  0.255456  0.035146
+No action   0.006306  0.000000  0.277518
+Q-learning  0.003347  0.250069  0.035169
